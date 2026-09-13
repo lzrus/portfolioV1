@@ -83,7 +83,7 @@
     const cursor = document.createElement('span');
     cursor.className = 'typewriter-cursor';
     cursor.textContent = settings.cursor;
-    cursor.style.color = '#ffffff';
+    // La couleur sera gérée par CSS selon le thème
 
     element.innerHTML = '';
     element.appendChild(beforeSpan);

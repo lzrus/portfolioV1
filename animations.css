@@ -14,6 +14,11 @@
 .typewriter-cursor {
   display: inline-block;
   animation: blink 0.53s infinite;
+  color: var(--white);
+}
+
+[data-theme="light"] .typewriter-cursor {
+  color: #0c0c0e;
 }
 
 @keyframes blink {
